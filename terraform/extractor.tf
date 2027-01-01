@@ -13,7 +13,7 @@ resource "google_cloud_run_v2_job" "api_extractor" {
       service_account = "517088476030-compute@developer.gserviceaccount.com"
 
       containers {
-        image = "us-central1-docker.pkg.dev/${var.project_id}/cloud-run-source-deploy/ecommerce-api-extractor:latest"
+        image = "us-central1-docker.pkg.dev/${var.project_id}/cloud-run-source-deploy/ecommerce-api-extractor:simple-v1"
 
         resources {
           limits = {
